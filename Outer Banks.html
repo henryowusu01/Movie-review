@@ -1,0 +1,104 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outer Banks</title>
+ </head>
+ <link rel="stylesheet" href="style.css">
+ <body class="obx">
+
+ <nav class="navigation">
+    <img src="cineWorld-removebg-preview.png" class="logo">
+
+    <ul class="nav-links">
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="AboutUs.html">About Us</a></li>
+        
+        <li><a href="AllAmerican.html">AllAmerican</a></li>
+        <li><a href="Bel-Air.html">Bel-Air</a></li>
+    </ul>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search Movies">
+        <button>🔍</button>
+    </div>
+</nav>
+
+<header> 
+    <h1 style="text-align: left"> <img src="cineWorld__3_-removebg-preview.png" class="logo"></h1>
+  
+<h2 style="text-align: center;">________________________________________________</h2>
+
+<h1 style="text-align: center;"><strong> Outer Banks </strong> </h1>
+    <img src ="outerb.jpg" width="200" height="300" style="text-align: center;">
+    
+    <p> 
+        Outer Banks is an American action-adventure / mystery / teen-drama series that first premiered on Netflix on April 15, 2020.
+       The show is set in a coastal community in the Outer Banks area of North Carolina. It centers on two socially divided groups: 
+       the working-class “Pogues” and the wealthy “Kooks.”
+    </p>
+
+    <p> 
+        At its heart, the story follows a group of young friends from the Pogues led by John B. Routledge, determined to uncover a legendary treasure — 
+        the gold from the shipwreck of the “Royal Merchant.” Their mission becomes more than just a treasure hunt:
+         it’s a journey of loyalty, survival, friendship, class conflict, and justice as they clash with privileged families and shady adversaries
+    </p>
+
+    <p> 
+        As seasons go on, Outer Banks mixes teen drama, romance, crime, adventure, and betrayal — 
+        making it a blend of youthful coming-of-age and high-stakes treasure-hunting. 
+        The stakes get higher, relationships more complicated, and the secrets deeper, turning a beach-town backdrop into a site of danger, loyalty, and moral dilemmas
+    </p>
+    
+    <h2 style="text-align: center;"> Main Cast & Characters </h2>
+
+    <p style="text-align: center;"> Chase Stokes as John B. Routledge — leader of the Pogues, searching for his missing father and determined to find the gold from the Royal Merchant.</p>
+     <p style="text-align: center;"> Madelyn Cline as Sarah Cameron — from a wealthy “Kook” family, but becomes romantically linked to John B. and eventually gets involved deeply in the Pogues’ hunt </p>
+      <p style="text-align: center;"> Madison Bailey as Kiara “Kie” Carrera — a character born into privilege (Kook family), but sympathizes with and fights alongside the Pogues. </p>
+       <p style="text-align: center;"> Jonathan Daviss as Pope Heyward — another Pogue and close friend in the core group of treasure hunters.</p>
+        <p style="text-align: center;"> Rudy Pankow as JJ Maybank — John B.’s reckless, loyal best friend, known for being willing to stake everything for his friends.</p>
+ 
+    <a href="Home.html"> Go Back Home </a>
+   <h2 style="text-align: center;">________________________________________________</h2>
+
+<footer style="text-align: center;"> © 2025 CineWorld. All rights reserved.</footer>
+      <footer style="text-align: center;"> Your trusted destination for movie reviews, ratings, and cinematic discovery.</footer>
+
+    <footer>
+  <p style="text-align: center;">Follow Us ON:</p>
+  <div class="social-icons" style="text-align: center;">
+
+    <a href="#"><img src="IG.png" alt="Instagram" width="50" height="40"></a>
+    <a href="#"><img src="youtube-logo-png-2069.png" alt="YouTube"width="50" height="40"></a>
+    <a href="#"><img src="twitter-x-logo-42562.png" alt="Twitter(X)" width="50" height="40"></a>
+    <a href="#"><img src="TIKTOK.png" alt="Tiktok" width="50" height="40"></a>
+  </div>
+
+</footer> 
+
+<script>
+const movies = document.querySelectorAll('.movie');
+//
+
+movies.forEach(movie => {
+    movie.addEventListener('hover', () => {
+        movies.forEach(other => {
+            if (other !== movie) {
+                other.classList.add('faded');
+            }
+        });
+    });
+
+    movie.addEventListener('hover', () => {
+        movies.forEach(other => {
+            other.classList.remove('faded');
+        });
+    });
+});
+
+
+</script>
+
+</body>
+ </html>
